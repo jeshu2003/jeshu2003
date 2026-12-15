@@ -1,10 +1,24 @@
 # 👋 Hi, I'm Jeshu Denzil Deve
 
-\<h3 align="center">   Aspiring AI Engineer • Python Developer • SQL Enthusiast \</h3>
+\<h3 align="center">
+&#x20; Aspiring AI Engineer • Python Developer • SQL Enthusiast
+\</h3>
 
-\<p align="center">   \<a href="[https://github.com/JESHUDENZILDEVE](https://github.com/JESHUDENZILDEVE)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://linkedin.com/in/jeshudenzildeve](https://linkedin.com/in/jeshudenzildeve)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:jeshudenzil007\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/jeshu2003](https://github.com/jeshu2003)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/jeshudenzildeve](https://linkedin.com/in/jeshudenzildeve)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:jeshudenzil007\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
+\</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Aspiring+AI+Engineer;Python+Developer;SQL+Enthusiast;Exploring+Artificial+Intelligence;Building+Practical+Projects;Learning+and+Growing+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=750\&lines=Aspiring+AI+Engineer;Python+Developer;SQL+Enthusiast;Exploring+Artificial+Intelligence;Building+Practical+Projects;Learning+and+Growing+Every+Day)" alt="Typing animation"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Aspiring+AI+Engineer;Python+Developer;SQL+Enthusiast;Exploring+Artificial+Intelligence;Building+Practical+Projects;Learning+and+Growing+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=750\&lines=Aspiring+AI+Engineer;Python+Developer;SQL+Enthusiast;Exploring+Artificial+Intelligence;Building+Practical+Projects;Learning+and+Growing+Every+Day)" alt="Typing animation"/>
+\</p>
 
 ---
 
@@ -26,8 +40,8 @@ I'm interested in applying programming and database concepts to develop practica
 ## 🌐 Professional Profiles
 
 \<p align="center">
-&#x20; \<a href="[https://github.com/JESHUDENZILDEVE](https://github.com/JESHUDENZILDEVE)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-JESHUDENZILDEVE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-JESHUDENZILDEVE-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile"/>
+&#x20; \<a href="[https://github.com/jeshu2003](https://github.com/jeshu2003)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-jeshu2003-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-jeshu2003-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile"/>
 &#x20; \</a>
 &#x20; \<a href="[https://linkedin.com/in/jeshudenzildeve](https://linkedin.com/in/jeshudenzildeve)">
 &#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Jeshu%20Denzil%20Deve-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Jeshu%20Denzil%20Deve-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn Profile"/>
@@ -57,14 +71,14 @@ I'm interested in applying programming and database concepts to develop practica
 ### ⚙️ Development Tools & Platforms
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,github,linux](https://skillicons.dev/icons?i=vscode,github,linux)" alt="Development tools"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,github](https://skillicons.dev/icons?i=vscode,github)" alt="Development tools"/>
 \</p>
 
 - Visual Studio Code
 - Jupyter Notebook
 - MySQL Workbench
 - GitHub
-- Linux
+- Linux (Basic Commands)
 
 ---
 
@@ -72,7 +86,7 @@ I'm interested in applying programming and database concepts to develop practica
 
 ### 📊 E-commerce Sales & Customer Analytics
 
-**Technologies:** Python-independent SQL Project | MySQL Workbench | SQL
+**Technologies:** SQL | MySQL Workbench
 
 Developed a seven-table e-commerce analytics database to explore sales performance and customer behavior using SQL.
 
@@ -168,7 +182,7 @@ Built a Python-based AI voice assistant to automate daily tasks, retrieve inform
 
 ## 🔧 Tools & Technologies
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,vscode,github,linux](https://skillicons.dev/icons?i=python,vscode,github,linux)" alt="Development tools"/> \</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,vscode,github](https://skillicons.dev/icons?i=python,vscode,github)" alt="Development tools"/> \</p>
 
 \<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python"/>   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="SQL"/>   \<img src="[https://img.shields.io/badge/MySQL_Workbench-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL_Workbench-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="MySQL Workbench"/>   \<img src="[https://img.shields.io/badge/Oracle_SQL-F80000?style=flat-square&logo=oracle&logoColor=white](https://img.shields.io/badge/Oracle_SQL-F80000?style=flat-square\&logo=oracle\&logoColor=white)" alt="Oracle SQL"/>   \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=flat-square\&logo=jupyter\&logoColor=white)" alt="Jupyter Notebook"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub"/> \</p>
 
@@ -176,28 +190,26 @@ Built a Python-based AI voice assistant to automate daily tasks, retrieve inform
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=JESHUDENZILDEVE&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=JESHUDENZILDEVE\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="170" alt="GitHub statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=JESHUDENZILDEVE&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=JESHUDENZILDEVE\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" alt="Top programming languages"/> \</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=jeshu2003&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=jeshu2003\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="170" alt="GitHub statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jeshu2003&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jeshu2003\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" alt="Top programming languages"/> \</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=JESHUDENZILDEVE&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=JESHUDENZILDEVE\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/> \</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=jeshu2003&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=jeshu2003\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/> \</p>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=JESHUDENZILDEVE&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=JESHUDENZILDEVE\&theme=tokyo-night\&hide_border=true)" alt="GitHub contribution activity graph"/> \</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=jeshu2003&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=jeshu2003\&theme=tokyo-night\&hide_border=true)" alt="GitHub contribution activity graph"/> \</p>
 
 ---
 
 ## 👀 Profile Visitors
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=JESHUDENZILDEVE&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=JESHUDENZILDEVE\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile views"/>
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=jeshu2003&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=jeshu2003\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile views"/> \</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-\<p align="center">   \<a href="[https://github.com/JESHUDENZILDEVE](https://github.com/JESHUDENZILDEVE)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://linkedin.com/in/jeshudenzildeve](https://linkedin.com/in/jeshudenzildeve)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:jeshudenzil007\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/jeshu2003](https://github.com/jeshu2003)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://linkedin.com/in/jeshudenzildeve](https://linkedin.com/in/jeshudenzildeve)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:jeshudenzil007\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
 
 \<p align="center">   \<i>Learning, building, and growing towards a career in Artificial Intelligence.\</i> \</p>
