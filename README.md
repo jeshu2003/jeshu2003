@@ -239,5 +239,9 @@ Built a Python-based AI voice assistant to automate daily tasks, retrieve inform
 </p>
 
 <p align="center">
-  <img src="./assets/jeshu-profile.svg" width="100%" alt="Jeshu Profile"/>
+  <img
+    src="./assets/jeshu-profile.svg"
+    width="100%"
+    alt="Jeshu Profile"
+  />
 </p>
