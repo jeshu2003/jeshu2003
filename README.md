@@ -237,3 +237,7 @@ Built a Python-based AI voice assistant to automate daily tasks, retrieve inform
 <p align="center">
   <i>Learning, building, and growing towards a career in Artificial Intelligence.</i>
 </p>
+
+<p align="center">
+  <img src="./assets/jeshu-profile.svg" width="100%" alt="Jeshu Profile"/>
+</p>
